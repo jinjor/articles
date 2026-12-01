@@ -45,15 +45,15 @@ published: false
 
 ### 1. 通知先とメンションの改善
 
-一言で言うと、テストの種類ごと・職種ごとになっていた通知を、開発チームごとの通知にしました。あるプロダクト A の E2E テストが失敗した時の通知を単純化すると、こうなります。
+一言で言うと、テストの種類ごと・職種ごとになっていた通知を、開発チームごとの通知にしました。あるチーム A が所有する E2E テストが失敗した時の通知を単純化すると、こうなります。
 
 Before:
 - 通知先: #notify-e2e
-- メンション先: @product-a-frontend, @product-a-qa
+- メンション先: @team-a-frontend, @team-a-qa
 
 After:
-- 通知先: #notify-product-a
-- メンション先: @product-a-developers
+- 通知先: #notify-team-a
+- メンション先: @team-a-developers
 
 E2E/AIT/SIT の通知先チャンネルを統一することで、プロダクト開発チームの関心のあるテストを誰でも 1 箇所で見られるようになりました。
 
