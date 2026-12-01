@@ -5,7 +5,6 @@ type: "tech"
 topics: ["Playwright", "E2Eテスト", "テスト"]
 publication_name: knowledgework
 published: false
-published_at: 2026-12-02 12:00
 ---
 
 :::message
