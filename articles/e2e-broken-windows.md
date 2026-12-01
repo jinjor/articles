@@ -112,7 +112,7 @@ E2E/AIT/SIT の通知先チャンネルを統一することで、プロダク�
 - 全てのテストが通った日は「💚 ALL GREEN 💚」と表示（緑の絵文字をランダムで表示）
 - カバレッジが増えた時は「↑UP」と表示（減った時は何も出さない）
 
-![ALL GREEN の表示](/images/e2e-broken-windows/all-green.png =409x)
+![ALL GREEN の表示](/images/e2e-broken-windows/all-green.png =406x)
 ![カバレッジの ↑UP 表示](/images/e2e-broken-windows/up.png =123x)
 
 「テストを追加した時の ↑UP が地味に嬉しい」というフィードバックを複数人からもらっています。今後ももっと色んな工夫を盛り込んでいけたらと思います。
