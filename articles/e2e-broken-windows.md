@@ -49,7 +49,7 @@ published: false
 
 | | Before | After |
 |---|---|---|
-| 通知先 | `#notify-e2e` | `#notify-team-a` |
+| 通知先チャンネル | `#notify-e2e` | `#notify-team-a` |
 | メンション先 | `@team-a-frontend`, `@team-a-qa` | `@team-a-developers` |
 
 E2E/AIT/SIT の通知先チャンネルを統一することで、プロダクト開発チームの関心のあるテストを誰でも 1 箇所で見られるようになりました。
