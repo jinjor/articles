@@ -97,7 +97,7 @@ E2E/AIT/SIT のチャンネルを統一することで、プロダクト開発�
 しかし、Lightdash の URL を渡して「これから毎日これを見てください」と言っても見てくれる人はいません。
 そこで、各チームの Slack チャンネルに次のようなレポートを毎日送るようにしました（説明用の値に変えています）。
 
-![日次レポート](/images/e2e-broken-windows/e2e-team-report.png)
+![日次レポート](/images/e2e-broken-windows/e2e-team-report.png =721x)
 
 これはプロダクトやサービスごとにテスト結果の履歴を並べたもので、失敗するとその日は赤い表示（数字は落ちたテストケースの数）になります。
 つまり、この赤い四角が横に長く伸びるほど長い期間放置されているということになります。
@@ -154,8 +154,8 @@ E2E/AIT/SIT のチャンネルを統一することで、プロダクト開発�
 - 全てのテストが通った日は「💚 ALL GREEN 💚」と表示（緑の絵文字をランダムで表示）
 - カバレッジが増えた時は「UP↑」と表示（減った時は何も出さない）
 
-![ALL GREEN の表示](/images/e2e-broken-windows/all-green.png)
-![カバレッジの UP↑ 表示](/images/e2e-broken-windows/up.png)
+![ALL GREEN の表示](/images/e2e-broken-windows/all-green.png =409x)
+![カバレッジの UP↑ 表示](/images/e2e-broken-windows/up.png =123x)
 
 「テストを追加した時の UP↑ が地味に嬉しい」というフィードバックを複数人からもらっています。
 今後ももっと色んな工夫を盛り込んでいけたらと思います。
