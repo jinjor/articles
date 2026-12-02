@@ -4,7 +4,7 @@ emoji: "⚙️"
 type: "tech"
 topics: ["Claude Code", "GitHub Actions"]
 publication_name: knowledgework
-published: true
+published: false
 ---
 
 こんにちは。ナレッジワークの [torii](https://twitter.com/jinjor) です。
