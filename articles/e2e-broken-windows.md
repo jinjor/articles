@@ -4,7 +4,7 @@ emoji: "🪟"
 type: "tech"
 topics: ["Playwright", "E2Eテスト", "テスト"]
 publication_name: knowledgework
-published: false
+published: true
 ---
 
 :::message
